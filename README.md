@@ -34,7 +34,7 @@ Open existing Obsidian or Typora notes directly without changing how you write:
 - Multi-select status toggles (`To Do`, `In Progress`, `Done`), section/tag grouping, per-group progress bars, and a compact search dropdown.
 - Floating mini calendar on the right with `⏳` scheduled dates, `📅` due dates, overdue labels, and text priorities (`Highest / High / Medium / Low`). Quick Add matches the bullet or numbered style above, and each task supports subtasks, inline editing, jump to source, undoable delete, group completion, and copying the filtered list.
 
-> 📷 **[Screenshot 3 — Tasks View & Mini Calendar]**: Upload `docs/tasks-calendar.png` to replace this placeholder (`https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/tasks-calendar.png`).
+![Tasks View and Mini Calendar](https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/tasks-calendar.png)
 
 ### Code Blocks & Optional DMSQL Integration
 - Searchable language switcher, line highlights, high-contrast dark code cards, and one-click **Open as File** (e.g. opens SQL snippets as unsaved `.sql` tabs).
