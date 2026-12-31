@@ -9,7 +9,7 @@
 - **问题反馈 / 功能建议**：前往 GitHub 提交 [Issue](https://github.com/dmsql123/litemd/issues)
 - **版本下载**：[GitHub Releases](https://github.com/dmsql123/litemd/releases)
 
-> 📷 **[插图 1 — 首页总览图]**：放入 `docs/overview.png` 后替换为 `https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/overview.png`。
+![LiteMD 首页总览](https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/overview.png)
 
 ---
 
@@ -21,11 +21,13 @@
 - **Typora & GFM**：支持 Frontmatter、`[TOC]`、折叠块、文本对齐与着色、上下标、键帽、定义列表、代码块标题/高亮行等。
 - **图表与公式**：内置按需加载的 **Mermaid** 图表与离线 **KaTeX** 公式（含化学式）。
 
-> 📷 **[插图 2 — 语法与可视化表格]**：放入 `docs/syntax-table.png` 后替换为 `https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/syntax-table.png`。
+![富语法与图表](https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/syntax-table.png)
 
 ### 所见即所得表格 & 编辑工具栏
 - **表格直接改**：不用切回源码，点击格子就能输入；支持 `Tab` / `Shift+Tab` / `Enter` 跳转、最后一格自动补行，悬浮条支持 `+ 行 / + 列 / 删行 / 删列 / 删表 / 对齐 / 源码`。
 - **常用工具栏**：标题、引用、Callout、代码块、Excel/TSV 直接转 Markdown 表格、格式刷、批量修改全文代码块语言、下划线/高亮/文字和背景色/对齐/上下标，以及常用文本批处理工具。窗口变窄时会自动收进「更多」菜单。
+
+![可视化表格编辑](https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/visual-table.png)
 
 ### 待办视图 & 月历管理
 - 一键把整篇文档分散在各个章节里的无序/有序待办收拢到一个视图里（自动隐藏原文和大纲，专心看任务）。
@@ -38,7 +40,7 @@
 - 代码块支持带搜索的语言下拉切换、高亮行、亮色主题下也保持清晰的深色代码卡片，以及一键「以文件打开」（例如 SQL 会以未保存的 `.sql` 新标签打开）。
 - **独立插件，按需联动 DMSQL**：未安装 DMSQL 时不会出现任何数据库相关按钮；同时安装了 DMSQL 且文档里有 SQL 代码块时，会自动出现连接绑定条、`▶ 运行`、`新子标签运行` 和工具栏的 DMSQL 图标，直接调用 DMSQL 原生面板看结果。
 
-> 📷 **[插图 4 — SQL 代码块联动 DMSQL（可选）]**：放入 `docs/dmsql-integration.png` 后替换为 `https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/dmsql-integration.png`。
+![SQL 代码块联动 DMSQL](https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/dmsql-integration.png)
 
 ---
 
