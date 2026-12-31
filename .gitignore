@@ -1,0 +1,16 @@
+*.vsix
+.DS_Store
+Thumbs.db
+
+# IDE / local config — never commit
+.cursor/
+
+# Local secrets — never commit
+.env.local
+.env*.local
+.git-credentials
+
+# Local release scripts
+publish_*.py
+publish_*.ps1
+release.py
