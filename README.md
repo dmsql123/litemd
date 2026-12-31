@@ -6,6 +6,8 @@ A Markdown live-preview editor compatible with Obsidian & Typora syntax. Lightwe
 
 Works with VS Code, Cursor, Windsurf, Antigravity, VSCodium, and other compatible editors.
 
+> **100% free — now and forever.** No account, no subscription, no paywalls, and no telemetry. Everything runs locally.
+
 - **Feedback / Feature Requests**: Open an [Issue](https://github.com/dmsql123/litemd/issues) on GitHub
 - **Releases**: [GitHub Releases](https://github.com/dmsql123/litemd/releases)
 

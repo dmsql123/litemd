@@ -6,6 +6,8 @@
 
 支持 VS Code、Cursor、Windsurf、Antigravity、VSCodium 等兼容编辑器，支持中英双语自适应。
 
+> **现在免费，以后也永久免费。** 无需登录、无订阅付费、无功能限制，纯本地运行不收集数据。
+
 - **问题反馈 / 功能建议**：前往 GitHub 提交 [Issue](https://github.com/dmsql123/litemd/issues)
 - **版本下载**：[GitHub Releases](https://github.com/dmsql123/litemd/releases)
 
