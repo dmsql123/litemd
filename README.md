@@ -39,7 +39,7 @@ Open existing Obsidian or Typora notes directly without changing how you write:
 ![Tasks View and Mini Calendar](https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/tasks-calendar.png)
 
 ### Code Blocks & Optional DMSQL Integration
-- Searchable language switcher, line highlights, high-contrast dark code cards, and one-click **Open as File** (e.g. opens SQL snippets as unsaved `.sql` tabs).
+- Searchable language switcher, line highlights, high-contrast dark code cards, and **Open as File** (e.g. opens SQL snippets as unsaved `.sql` tabs).
 - **Standalone by default, optional DMSQL support**: Nothing database-related appears if DMSQL is not installed. When DMSQL is installed and a note contains SQL blocks, connection binding, `▶ Run`, `Run in New Tab`, and a DMSQL sidebar shortcut appear automatically.
 
 ![SQL Block with DMSQL Integration](https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/dmsql-integration.png)
