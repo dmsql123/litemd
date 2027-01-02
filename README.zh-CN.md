@@ -44,6 +44,15 @@
 
 ![SQL 代码块联动 DMSQL](https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/dmsql-integration.png)
 
+### 自定义主题与主题快捷设置
+- **内置主题与自定义主题并存**：内置多套亮/暗主题，也支持在当前工作区 `.litemd/themes/` 下创建多个自定义主题（`themes.json` + 可直接编辑的 `.css` 文件）。
+- **主题快捷设置面板**：支持通过核心六色自动派生半透明衍生色、可选独立深色代码终端卡片、左右分栏拖动调宽、全景实时预览，以及底部「自定义 CSS」编辑框（按 `Ctrl/Cmd+S` 保存并同步写回 `@litemd-vars` 变量区与扩展 CSS）。
+- **样式速查表**：编写自定义 CSS 时可查阅当前支持的全部选择器、状态属性与 `--litemd-*` 变量：
+  - [自定义主题样式速查表（中文）](https://github.com/dmsql123/litemd/blob/main/docs/CUSTOM_THEME_CSS_REFERENCE.zh-CN.md)
+  - [Custom Theme CSS Reference（English）](https://github.com/dmsql123/litemd/blob/main/docs/CUSTOM_THEME_CSS_REFERENCE.md)
+
+![LiteMD 自定义主题与主题快捷设置](https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/custom-theme.png)
+
 ---
 
 ## 如何设置默认打开

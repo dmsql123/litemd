@@ -14,3 +14,7 @@ Thumbs.db
 publish_*.py
 publish_*.ps1
 release.py
+
+# Dashboard templates (staged locally, release later with next version)
+litemd-dashboard-template-cn/
+litemd-dashboard-template-en/

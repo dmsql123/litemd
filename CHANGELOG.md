@@ -2,6 +2,23 @@
 
 All notable changes to **LiteMD** are documented in this file.
 
+## [1.1.0] - 2027-01-02
+
+### Added
+- **Custom CSS Themes & Theme Studio**: Added workspace custom theme support under `.litemd/themes/` (`themes.json` and commented `.css` files) with a visual **Theme Studio** panel featuring 6-color auto-derivation, optional dark code block card mode, resizable split view, full-element live preview, `Ctrl/Cmd+S` save shortcut, unsaved-change confirmation, and a **Custom CSS** box (empty by default).
+- **Custom Theme CSS Reference**: Added bilingual CSS selector, state attribute, and variable reference docs for theme authors.
+
+### Improvements
+- **Large document performance**: Added a `docStructureField` cache and separated `docChanged` from `selectionSet` refreshes to eliminate redundant full-document scans when moving the cursor in long notes.
+- **Theme manager caching**: Cached custom theme metadata and injected CSS in memory, synced `.litemd/themes/` with workspace folder changes, and scoped theme variables to `:root, body, #litemd-root` so floating menus and popovers inherit custom theme colors.
+- **Packaging hygiene**: Excluded workspace `.litemd/**` files from VSIX packages and ensured non-insider builds remove any leftover `sql-wasm.wasm`.
+
+### Bug Fixes
+- **Visual tables**: Unified `escapeTableCell()` to preserve escaped pipes (`\|`) and backtick-wrapped pipes when editing other cells or mutating rows/columns; flushed dirty cell edits and recomputed table bounds before mini-toolbar actions; allowed `Ctrl/Cmd+S/F/H` shortcuts while editing cells; fixed `TableWidget.eq()` to check `isReadMode` and `startLineNumber`.
+- **Rendering & input safety**: Skipped non-Mermaid fenced code blocks when scanning block math (`$$`); escaped code block language labels via `textContent`; added `isComposing` guards to all `Enter` handlers and suppressed passive blur saves during task list re-renders; unified task regexes across all 8 task states; added safe link protocol filtering and balanced-paren Markdown link scanning; added `FootnoteRefWidget.destroy()` cleanup and 64-entry caps for embedded note and Mermaid SVG caches.
+- **Bidirectional sync & host safety**: Aligned `computeMinimalDiff()` to UTF-16 surrogate boundaries; stopped swallowing external edits during `applyEdit` windows; queued external updates during IME composition; closed legacy temporary SQL tabs safely by tab reference; handled `untitled:` image pastes, malformed `%` encodings, and glob special characters safely; added config key allowlisting and `isReady()` reveal queueing.
+- **Custom themes**: Prevented light custom themes from inheriting the built-in Light theme's dark code block card overrides; fixed string-aware brace matching in `scopeCssForPreview()`; auto-cleaned legacy default comment blocks in the **Custom CSS** editor.
+
 ## [1.0.1] - 2027-01-02
 
 ### Improvements

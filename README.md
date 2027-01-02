@@ -44,6 +44,15 @@ Open existing Obsidian or Typora notes directly without changing how you write:
 
 ![SQL Block with DMSQL Integration](https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/dmsql-integration.png)
 
+### Custom Themes & Theme Studio
+- **12 built-in presets + custom themes**: Switch between built-in light and dark themes, or create multiple custom themes stored locally under `.litemd/themes/` (`themes.json` + commented `.css` files).
+- **Theme Studio**: Visual editor with core 6-color controls (auto-deriving translucent variants), optional separate dark code block card, resizable split view, live full-element preview, and a **Custom CSS** box that updates both the `@litemd-vars` block and bottom extension rules on save (`Ctrl/Cmd+S`).
+- **CSS Selector & Variable Reference**:
+  - [Custom Theme CSS Reference (English)](https://github.com/dmsql123/litemd/blob/main/docs/CUSTOM_THEME_CSS_REFERENCE.md)
+  - [自定义主题样式速查表 (中文)](https://github.com/dmsql123/litemd/blob/main/docs/CUSTOM_THEME_CSS_REFERENCE.zh-CN.md)
+
+![LiteMD Custom Theme Studio](https://cdn.jsdelivr.net/gh/dmsql123/litemd@main/docs/custom-theme.png)
+
 ---
 
 ## How to Set as Default Editor
